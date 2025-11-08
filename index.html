@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- El título cambia para diferenciarlo -->
+    <title>Listado de Propiedades (Sin Precios)</title>
+    
+    <meta name="description" content="Explore nuestro portafolio de proyectos inmobiliarios en CDMX. Proyectos residenciales de lujo.">
+    <meta name="keywords" content="Inmobiliaria, Lujo, Departamentos, CDMX, Inversión, INVI, HR, Portafolio">
+    
+    <style>
+        :root {
+            --color-background: #121212;
+            --color-text: #EAEAEA;
+            --color-primary: #D4AF37; 
+            --color-primary-dark: #B8860B;
+            --color-card-bg: #1E1E1E;
+            --color-border: #333333;
+            --font-main: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body {
+            width: 100%;
+            min-height: 100vh;
+            background: var(--color-background);
+            color: var(--color-text);
+            font-family: var(--font-main);
+            scroll-behavior: smooth;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 40px 20px; text-align: center; }
+        .header { margin-bottom: 40px; }
+        .logo-group { display: flex; gap: 25px; justify-content: center; margin-bottom: 30px; align-items: center; }
+        .logo-group img { height: 50px; object-fit: contain; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5)); }
+        h1 { font-size: clamp(2.5rem, 6vw, 4rem); font-weight: 800; margin-bottom: 10px; color: var(--color-primary); text-shadow: 0 2px 20px rgba(212, 175, 55, 0.3); }
+        .subtitle { font-size: clamp(1.1rem, 3vw, 1.5rem); color: #BDBDBD; font-weight: 300; margin-bottom: 50px; }
+        .property-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; justify-content: center; }
+        @media (min-width: 600px) { .property-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 900px) { .property-grid { grid-template-columns: repeat(2, 1fr); } }
+        .property-card { background: var(--color-card-bg); border: 1px solid var(--color-border); border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); transition: all 0.3s ease; display: flex; flex-direction: column; }
+        .property-card:hover { transform: translateY(-8px); box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5); border-color: var(--color-primary); }
+        .property-card img { width: 100%; height: 250px; object-fit: cover; border-bottom: 1px solid var(--color-border); }
+        .card-content { padding: 25px; display: flex; flex-direction: column; align-items: center; flex-grow: 1; }
+        .card-content h3 { font-size: 1.5rem; font-weight: 600; color: var(--color-text); margin-bottom: 25px; }
+        .cta-button { background: var(--color-primary); color: #000; border: none; padding: 14px 40px; border-radius: 50px; font-size: 1rem; font-weight: 700; cursor: pointer; transition: all 0.3s ease; display: inline-block; box-shadow: 0 10px 30px rgba(212, 175, 55, 0.25); text-decoration: none; text-align: center; margin-top: auto; }
+        .cta-button:hover { background: var(--color-primary-dark); transform: scale(1.05); box-shadow: 0 15px 40px rgba(212, 175, 55, 0.4); }
+        .footer { margin-top: 60px; padding-top: 30px; border-top: 1px solid var(--color-border); color: #888; font-size: 0.85rem; font-weight: 400; }
+        .footer p { margin-top: 5px; color: var(--color-primary); opacity: 0.7; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <div class="logo-group">
+                <img src="https://res.cloudinary.com/dtlpkbbcp/image/upload/v1761891745/img8_johvzg.png" alt="Logo HR">
+                <img src="https://res.cloudinary.com/dtlpkbbcp/image/upload/v1761891755/Captura_de_pantalla_2025-10-30_a_la_s_11.06.58_p.m._wxugr3.png" alt="Logo INVI">
+            </div>
+            <!-- Título cambiado -->
+            <h1>Listado de Propiedades</h1>
+            <p class="subtitle">Explore nuestros proyectos inmobiliarios</p>
+        </header>
+
+        <main class="property-grid">
+            
+            <!-- Propiedad 1: Álvaro Obregón 236 -->
+            <div class="property-card">
+                <img src="https://res.cloudinary.com/dtlpkbbcp/image/upload/v1762051033/Captura_de_pantalla_2025-11-01_a_la_s_8.31.14_p.m._fdmmxa.png" alt="Preview de Álvaro Obregón 236">
+                <div class="card-content">
+                    <h3>Álvaro Obregón 236</h3>
+                    <!-- Link modificado -->
+                    <a href="https://alvaro236-hct9o8qg.manus.space/?sinprecio=true" target="_blank" class="cta-button">
+                        Ver Presentación
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Propiedad 2: Huatabampo 42 -->
+            <div class="property-card">
+                <img src="https://res.cloudinary.com/dtlpkbbcp/image/upload/v1762051041/Captura_de_pantalla_2025-11-01_a_la_s_8.31.48_p.m._zyi7fy.png" alt="Preview de Huatabampo 42">
+                <div class="card-content">
+                    <h3>Huatabampo 42</h3>
+                    <!-- Link modificado -->
+                    <a href="https://huatap42-euxipijp.manus.space/?sinprecio=true" target="_blank" class="cta-button">
+                        Ver Presentación
+                    </a>
+                </div>
+            </div>
+
+            <!-- Propiedad 3: Prolongación San Antonio 423 -->
+            <div class="property-card">
+                <img src="https://res.cloudinary.com/dtlpkbbcp/image/upload/v1762051051/Captura_de_pantalla_2025-11-01_a_la_s_8.32.20_p.m._u4dhc8.png" alt="Preview de Prolongación San Antonio 423">
+                <div class="card-content">
+                    <h3>Prolongación San Antonio 423</h3>
+                    <!-- Link modificado -->
+                    <a href="https://prolong423-hvpjgz57.manus.space/?sinprecio=true" target="_blank" class="cta-button">
+                        Ver Presentación
+                    </a>
+                </div>
+            </div>
+
+            <!-- Propiedad 4: Hernández y Dávalos 286 -->
+            <div class="property-card">
+                <img src="https://res.cloudinary.com/dtlpkbbcp/image/upload/v1762051058/Captura_de_pantalla_2025-11-01_a_la_s_8.32.43_p.m._aj8ex3.png" alt="Preview de Hernández y Dávalos 286">
+                <div class="card-content">
+                    <h3>Hernández y Dávalos 286</h3>
+                    <!-- Link modificado y CORREGIDO -->
+                    <a href="https://hdavalos-286.vercel.app/?sinprecio=true" target="_blank" class="cta-button">
+                        Ver Presentación
+                    </a>
+                </div>
+            </div>
+
+            <!-- Propiedad 5: Cholula 109 -->
+            <div class="property-card">
+                <img src="https://res.cloudinary.com/dtlpkbbcp/image/upload/v1762051066/Captura_de_pantalla_2025-11-01_a_la_s_8.33.12_p.m._hvplx3.png" alt="Preview de Cholula 109">
+                <div class="card-content">
+                    <h3>Cholula 109</h3>
+                    <!-- Link modificado -->
+                    <a href="https://cholula-109.vercel.app/?sinprecio=true" target="_blank" class="cta-button">
+                        Ver Presentación
+                    </a>
+                </div>
+            </div>
+
+            <!-- Propiedad 6: Amsterdam 25 -->
+            <div class="property-card">
+                <img src="https://res.cloudinary.com/dtlpkbbcp/image/upload/v1762051072/Captura_de_pantalla_2025-11-01_a_la_s_8.33.29_p.m._gosib8.png" alt="Preview de Amsterdam 25">
+                <div class="card-content">
+                    <h3>Amsterdam 25</h3>
+                    <!-- Link modificado -->
+                    <a href="https://amsterdam-25.vercel.app/?sinprecio=true" target="_blank" class="cta-button">
+                        Ver Presentación
+                    </a>
+                </div>
+            </div>
+            
+        </main>
+        
+        <footer class="footer">
+            © 2025 Proyectos Inmobiliarios. Todos los derechos reservados.
+            <p>Portafolio de Proyectos</p>
+        </footer>
+    </div>
+    
+</body>
+</html>
